@@ -1,16 +1,23 @@
-## Hi there 👋
+# hey, i'm julius (lius-0x1) 👋
 
-<!--
-**Lius-0x1/Lius-0x1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+full stack developer · gis enthusiast · youtuber · always building, always learning
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### stack
+`html/css` `javascript` `react` `node.js` `express` `mongodb` `git` `gis`
+> backend skills: actively leveling up
+
+---
+
+### currently
+- 🔧 deepening backend skills — express, APIs, databases
+- 🗺️ exploring gis tools and geospatial data
+- 🎥 creating content on youtube
+- 🌱 open to collabs and interesting projects
+
+---
+
+### connect
+[![YouTube](https://img.shields.io/badge/YouTube-red?style=flat&logo=youtube)]([(https://www.youtube.com/@Lius_0x1/posts)])
+[![GitHub](https://img.shields.io/badge/GitHub-black?style=flat&logo=github)]([(https://github.com/Lius-0x1/Lius-0x1/edit/main/README.md)])
